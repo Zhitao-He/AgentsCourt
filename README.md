@@ -9,9 +9,8 @@ The official implementation of the paper titled [AgentsCourt: Building Judicial 
 `AgentsCourt/judge_result_process.py` reads `SimuCourt1.18(2).json` and
 `case_refine.json` from the current working directory. Install `openai` and
 `tqdm`, and set `OPENAI_API_KEY` in your environment before running the script.
-The default endpoint is `https://api.openai.com/v1`; set `OPENAI_BASE_URL` if
-you intentionally use another compatible provider. Use a key issued for that
-provider. Do not commit credentials to source control.
+The default endpoint is `https://api.openai.com/v1`; `OPENAI_BASE_URL` configures
+an alternative OpenAI-compatible endpoint.
 
 Model responses are parsed as JSON, with a Python literal fallback for legacy
 outputs. Judgment results must be dictionaries of strings, and legal citations
